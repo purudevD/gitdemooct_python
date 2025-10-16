@@ -1,0 +1,400 @@
+"student_description"
+"Name:Joshua
+Walters, email:greg43@hotmail.com"
+"Name:David
+Pratt, email:ewilliams@gmail.com"
+"Name:Kimberly
+Carroll, email:leslie90@gmail.com"
+"Name:Deborah
+Cain, email:rzhang@yahoo.com"
+"Name:William
+Davis, email:melinda79@gmail.com"
+"Name:Kristen
+Valenzuela, email:shughes@yahoo.com"
+"Name:Mary
+Lindsey, email:brandon17@hotmail.com"
+"Name:Jeremy
+Bradley, email:rebeccabenson@gmail.com"
+"Name:Katelyn
+Thompson, email:roserivera@hotmail.com"
+"Name:Nicole
+Sanchez, email:mcdowellshawn@gmail.com"
+"Name:Caleb
+Gallegos, email:darrell52@gmail.com"
+"Name:Yvonne
+Wright, email:ipowell@gmail.com"
+"Name:Hector
+King, email:ryan81@hotmail.com"
+"Name:Alexandra
+Dillon, email:laurenharmon@hotmail.com"
+"Name:Sarah
+Garcia, email:hillbrian@gmail.com"
+"Name:Yolanda
+Walker, email:karengonzalez@gmail.com"
+"Name:Taylor
+Diaz, email:jesseturner@yahoo.com"
+"Name:Jose
+Bennett, email:jeremy79@gmail.com"
+"Name:Karen
+Frazier, email:robersonelaine@gmail.com"
+"Name:Timothy
+Anderson, email:kbest@yahoo.com"
+"Name:Laura
+Parsons, email:charlescollins@hotmail.com"
+"Name:George
+Luna, email:jasminemiller@yahoo.com"
+"Name:Ricky
+Santana, email:bentleydenise@hotmail.com"
+"Name:Jose
+Reynolds, email:jennifer47@hotmail.com"
+"Name:Michelle
+Richardson, email:tcook@hotmail.com"
+"Name:Alexander
+Lozano, email:thomas00@gmail.com"
+"Name:Mark
+Cortez, email:racheljones@yahoo.com"
+"Name:Caroline
+Herrera, email:pgonzalez@gmail.com"
+"Name:Sharon
+Sullivan, email:nbaker@hotmail.com"
+"Name:Natalie
+Nelson, email:jennahurst@yahoo.com"
+"Name:Jennifer
+Estrada, email:myerscynthia@gmail.com"
+"Name:Joseph
+Williams, email:icruz@yahoo.com"
+"Name:Trevor
+Salinas, email:veronicagutierrez@gmail.com"
+"Name:Jennifer
+Chavez, email:derekgomez@gmail.com"
+"Name:Rodney
+Gallegos, email:michael90@hotmail.com"
+"Name:Connie
+Smith, email:coxkaren@gmail.com"
+"Name:Alicia
+Johnson, email:hawkinsluke@yahoo.com"
+"Name:Cynthia
+Armstrong, email:sean86@yahoo.com"
+"Name:Sean
+Gray, email:qbass@hotmail.com"
+"Name:Jacob
+Anderson, email:smithbrandon@yahoo.com"
+"Name:Alex
+Johnson, email:elizabeth39@hotmail.com"
+"Name:Robert
+Richardson, email:cheryljohnson@hotmail.com"
+"Name:Angela
+Thompson, email:lwilliams@hotmail.com"
+"Name:Kyle
+Cole, email:emily54@gmail.com"
+"Name:Erin
+Moody, email:pamrich@yahoo.com"
+"Name:Julie
+Rivera, email:hawkinsbrenda@yahoo.com"
+"Name:Julie
+Hughes, email:nshaw@hotmail.com"
+"Name:Kayla
+Johnson, email:andresdawson@hotmail.com"
+"Name:Tanya
+Weber, email:williamhernandez@gmail.com"
+"Name:Patrick
+Ellis, email:ylopez@yahoo.com"
+"Name:Alvin
+Wiggins, email:joseph67@yahoo.com"
+"Name:Tami
+Mata, email:susanortiz@gmail.com"
+"Name:Kevin
+Wilson, email:elizabeth32@yahoo.com"
+"Name:Dakota
+Serrano, email:emilyallen@gmail.com"
+"Name:David
+Allen, email:gary91@gmail.com"
+"Name:Kara
+Moreno, email:donaldstewart@gmail.com"
+"Name:Spencer
+Mckinney, email:ingramnicole@yahoo.com"
+"Name:Doris
+Edwards, email:riversheather@hotmail.com"
+"Name:Christopher
+Ball, email:akline@hotmail.com"
+"Name:Samuel
+Roth, email:william74@hotmail.com"
+"Name:Carrie
+Spears, email:jack09@gmail.com"
+"Name:Alejandro
+Mooney, email:lynnvaughan@yahoo.com"
+"Name:Karen
+Wheeler, email:jeremy61@yahoo.com"
+"Name:Theresa
+Davis, email:jasmindiaz@gmail.com"
+"Name:Devin
+Morris, email:virginiakelly@hotmail.com"
+"Name:Corey
+Woods, email:wolfekaren@yahoo.com"
+"Name:Deborah
+Ruiz, email:nelsonrobert@gmail.com"
+"Name:James
+Moore, email:syates@hotmail.com"
+"Name:Amanda
+Morris, email:ncarter@hotmail.com"
+"Name:Cynthia
+Farmer, email:tferguson@gmail.com"
+"Name:Carl
+Lewis, email:william66@hotmail.com"
+"Name:Angela
+Coleman, email:ejohnson@hotmail.com"
+"Name:Frank
+Krause, email:andrewatkins@yahoo.com"
+"Name:Nicolas
+Coleman, email:jamesmiller@yahoo.com"
+"Name:Christine
+Jenkins, email:rickytucker@yahoo.com"
+"Name:Sarah
+Gutierrez, email:deannafischer@gmail.com"
+"Name:Michael
+Hunter, email:kendraroberts@gmail.com"
+"Name:Emily
+Raymond, email:victoria22@gmail.com"
+"Name:Caitlin
+Hoffman, email:samuelharmon@gmail.com"
+"Name:Matthew
+Rice, email:qwatson@gmail.com"
+"Name:Emily
+Harris, email:michaelacosta@hotmail.com"
+"Name:Aaron
+Martinez, email:norrismiranda@hotmail.com"
+"Name:Belinda
+Mata, email:evanssergio@yahoo.com"
+"Name:Jodi
+Duarte, email:juanhamilton@yahoo.com"
+"Name:Stacey
+Wong, email:jamie02@yahoo.com"
+"Name:Brandon
+Hughes, email:jacob15@gmail.com"
+"Name:Rachel
+Mills, email:hking@yahoo.com"
+"Name:Paul
+Brown, email:amy25@yahoo.com"
+"Name:Vincent
+Greene, email:johnstondiana@gmail.com"
+"Name:Lindsey
+Knight, email:stevenscolleen@yahoo.com"
+"Name:Steven
+Ramirez, email:lmalone@gmail.com"
+"Name:Sean
+Curry, email:laurenjohnson@yahoo.com"
+"Name:Maria
+Woodward, email:iwhite@hotmail.com"
+"Name:Patrick
+Mathews, email:anthony24@yahoo.com"
+"Name:Andrew
+Tanner, email:qmullins@hotmail.com"
+"Name:Jordan
+Murillo, email:fcombs@gmail.com"
+"Name:Victoria
+Turner, email:maria36@gmail.com"
+"Name:Angela
+Smith, email:mcdonaldjodi@yahoo.com"
+"Name:William
+Phelps, email:moralesdavid@yahoo.com"
+"Name:Christopher
+Hayes, email:deancheryl@yahoo.com"
+"Name:Danielle
+Kelly, email:anne28@gmail.com"
+"Name:Rebekah
+Smith, email:estone@hotmail.com"
+"Name:Sarah
+Benjamin, email:steven27@gmail.com"
+"Name:Robert
+Schultz, email:drodgers@yahoo.com"
+"Name:Darryl
+Oliver, email:melvin19@hotmail.com"
+"Name:Alyssa
+Finley, email:martingary@yahoo.com"
+"Name:Lisa
+Keith, email:kathleenlopez@gmail.com"
+"Name:Monica
+Smith, email:williamestes@hotmail.com"
+"Name:Crystal
+Burgess, email:taylorpeter@hotmail.com"
+"Name:Henry
+Wall, email:wmerritt@hotmail.com"
+"Name:Brittany
+Gomez, email:keith40@yahoo.com"
+"Name:Kenneth
+Bell, email:maryhogan@yahoo.com"
+"Name:Daniel
+Simmons, email:hknapp@yahoo.com"
+"Name:Christine
+Santana, email:joshua28@gmail.com"
+"Name:Anne
+Russell, email:omiller@hotmail.com"
+"Name:Jenna
+Robertson, email:alanvazquez@yahoo.com"
+"Name:Brandy
+Schneider, email:combskevin@yahoo.com"
+"Name:Robert
+Stephens, email:stonekathleen@gmail.com"
+"Name:Jeffrey
+Brown, email:cindy33@gmail.com"
+"Name:George
+Blair, email:justin62@gmail.com"
+"Name:Tamara
+Davis, email:andersonaaron@yahoo.com"
+"Name:Nicholas
+Haley, email:smithmichael@gmail.com"
+"Name:Ryan
+James, email:sandra90@yahoo.com"
+"Name:Emily
+White, email:vsmith@hotmail.com"
+"Name:Joanna
+Pearson, email:paulwebb@gmail.com"
+"Name:Marcia
+Skinner, email:austinkim@gmail.com"
+"Name:Steven
+Callahan, email:armstrongdouglas@gmail.com"
+"Name:Joshua
+Cline, email:harrishannah@yahoo.com"
+"Name:Amber
+Morton, email:sgordon@yahoo.com"
+"Name:Allison
+Liu, email:rrobinson@gmail.com"
+"Name:Karen
+Allen, email:heather66@yahoo.com"
+"Name:Kristen
+Rodriguez, email:laceyjohnston@gmail.com"
+"Name:Bobby
+Rogers, email:maryrivera@gmail.com"
+"Name:Allen
+Johnson, email:fieldssusan@gmail.com"
+"Name:Nicole
+Wallace, email:candicemoreno@gmail.com"
+"Name:Kyle
+Davis, email:johnwise@hotmail.com"
+"Name:Miguel
+Austin, email:thomasadam@gmail.com"
+"Name:Nicholas
+Jones, email:parkersusan@yahoo.com"
+"Name:Katrina
+Welch, email:psmith@yahoo.com"
+"Name:Sandra
+Walker, email:iclay@hotmail.com"
+"Name:Brian
+Espinoza, email:flopez@hotmail.com"
+"Name:Denise
+Martin, email:kristina00@yahoo.com"
+"Name:Karina
+Sutton, email:baxterbradley@gmail.com"
+"Name:Stephanie
+Myers, email:jramos@gmail.com"
+"Name:Michael
+Lane, email:donna42@yahoo.com"
+"Name:Christine
+Elliott, email:vbell@hotmail.com"
+"Name:Kristin
+Chung, email:vwatkins@yahoo.com"
+"Name:Melissa
+Doyle, email:qhoward@gmail.com"
+"Name:Leslie
+Parker, email:turnersherri@yahoo.com"
+"Name:Robin
+Burke, email:mlewis@gmail.com"
+"Name:Jeffrey
+Smith, email:mallory08@hotmail.com"
+"Name:Corey
+Harris, email:wagnerjames@hotmail.com"
+"Name:Johnny
+Hall, email:chris73@gmail.com"
+"Name:Mary
+King, email:hodgejennifer@hotmail.com"
+"Name:Katie
+Payne, email:shubbard@hotmail.com"
+"Name:Alexis
+Garcia, email:patrickjohnson@hotmail.com"
+"Name:Timothy
+Weaver, email:eshelton@yahoo.com"
+"Name:Danny
+Boone, email:anathompson@hotmail.com"
+"Name:Jessica
+Powell, email:tammy25@yahoo.com"
+"Name:Robert
+Goodman, email:webbmelissa@hotmail.com"
+"Name:Terri
+Scott, email:meyersmichael@yahoo.com"
+"Name:Erica
+Reed, email:taratodd@hotmail.com"
+"Name:Kenneth
+Frey, email:zvaldez@hotmail.com"
+"Name:Tracy
+Jackson, email:william25@yahoo.com"
+"Name:Roy
+Peterson, email:alancarr@gmail.com"
+"Name:William
+Lopez, email:qbennett@gmail.com"
+"Name:Zachary
+Bryant, email:haley00@gmail.com"
+"Name:Brandon
+Romero, email:kirkdoyle@hotmail.com"
+"Name:Heather
+Bailey, email:bhendricks@hotmail.com"
+"Name:Kenneth
+Wolfe, email:bpatrick@yahoo.com"
+"Name:Ryan
+Brooks, email:hmartin@yahoo.com"
+"Name:Linda
+Lang, email:johnsonashley@hotmail.com"
+"Name:Brittany
+Snow, email:nancyreed@hotmail.com"
+"Name:David
+Smith, email:scott04@gmail.com"
+"Name:Brian
+Hamilton, email:sandy92@hotmail.com"
+"Name:Joanne
+Love, email:millspatricia@gmail.com"
+"Name:Misty
+Palmer, email:maria36@gmail.com"
+"Name:Julie
+Williams, email:adrianmiller@yahoo.com"
+"Name:Tracey
+Wells, email:daniel08@yahoo.com"
+"Name:Michael
+Casey, email:amber41@gmail.com"
+"Name:Jeremy
+Cruz, email:simmonschristian@hotmail.com"
+"Name:Matthew
+Reed, email:michaelgraham@gmail.com"
+"Name:Jaclyn
+Warner, email:cdunn@hotmail.com"
+"Name:Charles
+Garcia, email:davidalexander@hotmail.com"
+"Name:Leslie
+Mejia, email:xgarrett@gmail.com"
+"Name:Nathan
+Boyd, email:daniel86@gmail.com"
+"Name:Frances
+Robertson, email:daniellesantiago@hotmail.com"
+"Name:Melissa
+Reynolds, email:uponce@gmail.com"
+"Name:Brenda
+Hughes, email:oking@gmail.com"
+"Name:Gabriel
+Bell, email:jessicajones@yahoo.com"
+"Name:Eric
+Ortiz, email:joneskristen@gmail.com"
+"Name:Cheryl
+Smith, email:tracy41@gmail.com"
+"Name:Jeffrey
+Ruiz, email:brenda19@gmail.com"
+"Name:Dustin
+Wolfe, email:jackie18@yahoo.com"
+"Name:Zachary
+Smith, email:blackerika@gmail.com"
+"Name:Victor
+Phillips, email:theresa80@gmail.com"
+"Name:Jennifer
+Flores, email:hmathis@hotmail.com"
+"Name:Michael
+Bullock, email:ryan52@hotmail.com"
+"Name:Melissa
+Leon, email:zandrade@yahoo.com"
+NULL
